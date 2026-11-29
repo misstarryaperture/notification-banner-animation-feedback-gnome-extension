@@ -1,0 +1,16 @@
+{
+  "uuid": "notification-banner-animation-feedback@tarry.local",
+  "name": "Notification Banner Animation Feedback",
+  "description": "my first extensions!",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.notification-banner-animation-feedback",
+  "version-name": "0.1.0"
+}

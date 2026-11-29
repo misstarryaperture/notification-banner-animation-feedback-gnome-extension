@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.notification-banner-animation-feedback" path="/org/gnome/shell/extensions/notification-banner-animation-feedback/">
+    <key name="show-low-on-banner" type="b">
+      <default>false</default>
+      <summary>Show animation for LOW urgency</summary>
+      <description>Enable top bar feedback for low urgency notifications</description>
+    </key>
+    <key name="low-color" type="s">
+      <default>'#60a5fa'</default>
+      <summary>LOW urgency color</summary>
+      <description>Hex color used for low urgency notifications</description>
+    </key>
+    <key name="normal-color" type="s">
+      <default>'#38bdf8'</default>
+      <summary>NORMAL urgency color</summary>
+      <description>Hex color used for normal urgency notifications</description>
+    </key>
+  </schema>
+</schemalist>

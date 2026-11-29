@@ -7,7 +7,9 @@ Bring those graident bars depends on notification urgency level!
 
 1.
 ![Test 1](assets/test1.png)
-2.
-![Test 2](assets/test2.png)
+
 3.
+![Test 2](assets/test2.png)
+
+4.
 ![Test 3](assets/test3.png)
